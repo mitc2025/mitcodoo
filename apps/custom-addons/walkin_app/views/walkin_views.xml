@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <!-- Form view -->
+  <record id="view_walkin_form" model="ir.ui.view">
+    <field name="name">walkin.register.form</field>
+    <field name="model">walkin.register</field>
+    <field name="arch" type="xml">
+      <form string="Walk-in Visitor">
+        <sheet>
+          <!-- Two-column layout for Visitor Info and Contact Details -->
+          <group col="2">
+            <group string="Visitor Info">
+              <field name="name"/>
+              <field name="age"/>
+              <field name="company"/>
+              <field name="sector"/>
+              <field name="purpose"/>
+              <field name="person_to_meet"/>
+              <field name="description"/>
+            </group>
+
+            <group string="Contact Details">
+              <field name="phone_number"/>
+              <field name="email"/>
+              <field name="id_number"/>
+              <field name="badge_number"/>
+            </group>
+          </group>
+
+          <!-- Full-width group for Visit Timing -->
+          <group string="Visit Timing" col="2">
+            <field name="date"/>
+            <field name="check_in"/>
+            <field name="check_out"/>
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+
+  <!-- List view -->
+  <record id="view_walkin_tree" model="ir.ui.view">
+    <field name="name">walkin.register.list</field>
+    <field name="model">walkin.register</field>
+    <field name="type">list</field>
+    <field name="arch" type="xml">
+      <list string="Walk-in Visitors">
+        <field name="name"/>
+        <field name="company"/>
+        <field name="sector"/>
+        <field name="person_to_meet"/>
+        <field name="check_in"/>
+        <field name="check_out"/>
+      </list>
+    </field>
+  </record>
+
+  <!-- Action -->
+  <record id="walkin_action" model="ir.actions.act_window">
+    <field name="name">Walk-in Visitors</field>
+    <field name="res_model">walkin.register</field>
+    <field name="view_mode">list,form</field>
+  </record>
+</odoo>

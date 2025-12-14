@@ -1,0 +1,13 @@
+actual database = odoo_mitc
+user name = odooadmin
+password =same password ijayi
+initial database (not actually used but created by default) (described in env file) = postgres
+
+We didnt finilize certbot SSL activation so all https requests will fail >
+thats why workers is set to 0 for now
+
+Also make sure to check odoo.conf in this directory to make sure >
+proxy is enabled in case nginx certbot is successfully activated > 
+Also make sure you have longpolling block in your nginx odoo.conf file setup in workerd>0
+
+WE ARE USING POSTGRES DATABASE SYSTEM!!!

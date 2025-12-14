@@ -1,0 +1,20 @@
+{
+  'name': 'Reception Walk-in App',
+  'version': '1.0',
+  'summary': 'Register form for walk-in potential investors',
+  'Author': 'MITC',
+  'description': 'Still in development',
+  'category': 'Reception forms',
+  'website': 'https://www.mitc.mw',
+  'depends': [],
+  'data': [
+    "views/walkin_views.xml",
+    "views/walkin_menu.xml",
+    "security/ir.model.access.csv",
+  ],
+  'images': [],
+  'installable': True,
+  'application': True,
+  'auto_install': False,
+  'License': 'LGPL-3',
+}

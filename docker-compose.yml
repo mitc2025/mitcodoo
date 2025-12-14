@@ -1,0 +1,26 @@
+version: '3'
+services:
+  odoo:
+    image: odoo:18.0
+    env_file: .env
+    depends_on:
+      - postgres
+    ports:
+      - "8069:8069"
+    volumes:
+      - /home/erpadmin/odoo/data:/var/lib/odoo/data
+      - /home/erpadmin/odoo/apps/custom-addons:/mnt/extra-addons
+      - /home/erpadmin/odoo/odoo.conf:/etc/odoo/odoo.conf
+    command: odoo -c /etc/odoo/odoo.conf
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:17
+    env_file: .env
+    volumes:
+      - /home/erpadmin/odoo/db:/var/lib/postgresql/data/pgdata
+    restart: unless-stopped
+
+volumes:
+  data:
+  db:

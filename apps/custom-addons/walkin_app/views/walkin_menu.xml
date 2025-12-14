@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <data>
+    <menuitem
+      id="menu_walkin_root"
+      name="Walk‑in Register"
+      parent="crm.crm_menu_root"
+      sequence="10"
+    />
+
+    <menuitem
+      id="menu_walkin_register"
+      name="Visitor Register"
+      parent="menu_walkin_root"
+      action="walkin_action"
+      sequence="20"
+    />
+  </data>
+</odoo>
